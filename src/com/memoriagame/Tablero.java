@@ -47,6 +47,42 @@ public class Tablero {
 
     public void mostrar()
     {
-        //
+        System.out.println();
+        System.out.println("             TABLERO DE MEMORIA");
+        System.out.println("       1    2    3    4");
+        System.out.println("     +----+----+----+----+");
+
+        for (int fila = 0; fila < FILAS; fila++)
+        {
+            System.out.print("  " + (fila + 1) + "  |");
+
+            for (int columna = 0; columna < COLUMNAS; columna++)
+            {
+                if (descubiertas[fila][columna] || encontradas[fila][columna])
+                {
+                    System.out.printf(" %2d |", numeros[fila][columna]);
+                }
+                else
+                {
+                    System.out.print("  ? |");
+                }
+            }
+
+            System.out.println();
+            System.out.println("     +----+----+----+----+");
+        }
+        System.out.println();
     }
+
+    public boolean esSeleccionValida(int fila, int columna)
+    {
+        if (fila < 0 || fila >= FILAS || columna < 0 || columna >= COLUMNAS)
+        {
+            return false;
+        }
+
+        return !descubiertas[fila][columna]
+                && !encontradas[fila][columna];
+    }
+    
 }
