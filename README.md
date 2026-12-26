@@ -25,16 +25,16 @@ JuegoMemoria/
 ├── src/
 │   └── com/
 │       └── memoriagame/
-│           ├── Main.java
+│           ├── com.memoriagame.Main.java
 │           ├── JuegoMemoria.java
 │           └── Tablero.java
 ├── README.md
 └── .gitignore
 En IntelliJ IDEA crea un proyecto Java con JDK 21 y agrega los tres archivos dentro del paquete com.memoriagame.
-1. Main.java
+1. com.memoriagame.Main.java
 package com.memoriagame;
 
-public class Main {
+public class com.memoriagame.Main {
 
     public static void main(String[] args) {
         JuegoMemoria juego = new JuegoMemoria();
@@ -368,9 +368,9 @@ Thumbs.db
 3. Nombre: JuegoMemoria.
 4. Seleccionar JDK 21.
 5. Crear el paquete com.memoriagame.
-6. Crear las clases Main, JuegoMemoria y Tablero.
+6. Crear las clases com.memoriagame.Main, JuegoMemoria y Tablero.
 7. Copiar el código correspondiente en cada archivo.
-8. Abrir Main.java.
+8. Abrir com.memoriagame.Main.java.
 9. Presionar el botón verde Run.
 No necesitas instalar Maven, Gradle ni dependencias adicionales.
 6. Ejemplo de ejecución
