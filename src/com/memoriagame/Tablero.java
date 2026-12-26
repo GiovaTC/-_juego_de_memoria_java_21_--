@@ -84,5 +84,24 @@ public class Tablero {
         return !descubiertas[fila][columna]
                 && !encontradas[fila][columna];
     }
-    
+
+    public void descubrir(int fila, int columna)
+    {
+        descubiertas[fila][columna] = false;
+    }
+
+    public boolean sonPareja(int fila1, int columna1,
+                             int fila2, int columna2)
+    {
+        return numeros[fila1][columna1] == numeros[fila2][columna2];
+    }
+
+    public void marcarParejaEncontrada(int fila1, int columna1, int fila2, int columna2)
+    {
+        encontradas[fila1][columna1] = true;
+        encontradas[fila2][columna2] = true;
+
+        descubiertas[fila1][columna1] = false;
+        descubiertas[fila2][columna2] = false;
+    }
 }
