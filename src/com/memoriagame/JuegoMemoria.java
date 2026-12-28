@@ -92,7 +92,18 @@ public class JuegoMemoria {
 
         mostrarResultadoFinal();
         tablero.mostrar();
+    }
 
+    private void mostrarBienvenida()
+    {
+        System.out.println();
+        System.out.println("====================================");
+        System.out.println("       JUEGO DE MEMORIA");
+        System.out.println("====================================");
+        System.out.println("Encuentra las 8 parejas de numeros.");
+        System.out.println("Ingresa una fila y una columna.");
+        System.out.println("Las posiciones van del 1 al 4!");
+        System.out.println("====================================");
     }
 
     private void mostrarResultadoFinal() {
@@ -100,14 +111,10 @@ public class JuegoMemoria {
 
     private int[] solicitarSegundaPosicion(Tablero tablero, int[] primera)
     {
-        return null;    
+        return null;
     }
 
     private void mostrarEstadisticas() {
-    }
-
-    private void mostrarBienvenida() {
-
     }
 
     private int[] solicitarPosicion(Tablero tablero) {
