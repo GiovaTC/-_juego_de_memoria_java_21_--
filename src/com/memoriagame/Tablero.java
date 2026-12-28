@@ -125,4 +125,9 @@ public class Tablero {
     {
         return numeros[fila][columna];
     }
+
+    public void ocultar(int fila, int columna)
+    {
+        descubiertas[fila][columna] = false;
+    }
 }

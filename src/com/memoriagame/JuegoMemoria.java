@@ -66,13 +66,41 @@ public class JuegoMemoria {
 
                 parejasEncontradas++;
                 puntuacion += 100;
+
+                System.out.println("¡FELICIDADES! Encontraste una pareja!");
+            } else
+            {
+                puntuacion = Math.max(0, puntuacion - 10);
+
+                System.out.println("NO coinciden. INTENTA recordar sus posiciones!");
+
+                // se deja un momento para observar los numeros.
+                try
+                {
+                    Thread.sleep(1500);
+                } catch (InterruptedException e) {
+                    Thread.currentThread().interrupt();
+                    System.out.println("La pausa fue interrumpida!");
+                }
+
+                tablero.ocultar(primera[0], primera[1]);
+                tablero.ocultar(segunda[0], segunda[1]);
             }
 
+            System.out.println();
         }
+
+        mostrarResultadoFinal();
+        tablero.mostrar();
 
     }
 
-    private int[] solicitarSegundaPosicion(Tablero tablero, int[] primera) {
+    private void mostrarResultadoFinal() {
+    }
+
+    private int[] solicitarSegundaPosicion(Tablero tablero, int[] primera)
+    {
+        return null;    
     }
 
     private void mostrarEstadisticas() {
