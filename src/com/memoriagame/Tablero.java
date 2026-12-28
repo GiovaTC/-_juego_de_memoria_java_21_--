@@ -104,4 +104,25 @@ public class Tablero {
         descubiertas[fila1][columna1] = false;
         descubiertas[fila2][columna2] = false;
     }
+
+    public boolean todasLasParejasEncontradas()
+    {
+        for (int fila = 0; fila < FILAS; fila++)
+        {
+            for (int columna = 0; columna < COLUMNAS; columna++)
+            {
+                if (!encontradas[fila][columna])
+                {
+                    return false;
+                }
+            }
+        }
+
+        return true;
+    }
+
+    public int obtenerNumero(int fila, int columna)
+    {
+        return numeros[fila][columna];
+    }
 }
