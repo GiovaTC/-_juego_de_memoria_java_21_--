@@ -114,15 +114,50 @@ public class JuegoMemoria {
         System.out.println();
     }
 
+    private int[] solicitarPosicion(Tablero tablero)
+    {
+        while (true)
+        {
+            int fila = solicitarNumero("Fila (1-4): ") - 1;
+            int columna = solicitarNumero("Columna (1-4): ") - 1;
+
+            if (fila < 0 || fila >= 4 || columna < 0 || columna >= 4)
+            {
+                System.out.println("POSICION fuera del tablero. INTENTA DE nuevo!");
+                continue;
+            }
+
+            if (!tablero.esSeleccionValida(fila, columna))
+            {
+                System.out.println("esa casilla ya esta Descubierta! Elige OTRA!");
+                continue;
+            }
+
+            return new int[]{fila, columna};
+        }
+    }
+
+    private int solicitarNumero(String mensaje) {
+        while (true)
+        {
+            System.out.print(mensaje);
+            String entrada = scanner.nextLine().trim();
+
+            try
+            {
+                return Integer.parseInt(entrada);
+            } catch (NumberFormatException e)
+            {
+                System.out.println("entrada invalida. INGRESE un numero entero!");
+            }
+        }
+    }   
+
     private void mostrarResultadoFinal() {
     }
 
     private int[] solicitarSegundaPosicion(Tablero tablero, int[] primera)
     {
-        return null;
-    }
-
-    private int[] solicitarPosicion(Tablero tablero) {
         return null;
     }
 
