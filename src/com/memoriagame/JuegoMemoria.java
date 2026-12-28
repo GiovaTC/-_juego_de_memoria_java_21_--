@@ -151,9 +151,32 @@ public class JuegoMemoria {
                 System.out.println("entrada invalida. INGRESE un numero entero!");
             }
         }
-    }   
+    }
 
-    private void mostrarResultadoFinal() {
+    private void mostrarResultadoFinal()
+    {
+        System.out.println();
+        System.out.println("====================================");
+        System.out.println("          ¡JUEGO COMPLETADO!");
+        System.out.println("====================================");
+        System.out.println("Parejas encontradas: " + parejasEncontradas);
+        System.out.println("Intentos realizados: " + intentos);
+        System.out.println("Puntuación final: " + puntuacion);
+
+        if (intentos == 8)
+        {
+            System.out.println("EXCELENTE! encontraste todas las parejas sin errores!");
+        }
+        else if (intentos <= 12)
+        {
+            System.out.println("MUY bien! tienes una excelente memoria!");
+        }
+        else
+        {
+            System.out.println("BUEN trabajo puedes intentar mejorar tu RECORD!");
+        }
+
+        System.out.println("====================================");
     }
 
     private int[] solicitarSegundaPosicion(Tablero tablero, int[] primera)
