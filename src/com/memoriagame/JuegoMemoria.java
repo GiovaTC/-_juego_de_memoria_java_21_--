@@ -106,15 +106,20 @@ public class JuegoMemoria {
         System.out.println("====================================");
     }
 
+    private void mostrarEstadisticas()
+    {
+        System.out.println("INTENTOS: " + intentos
+                + " | Parejas: " + parejasEncontradas + "/8"
+                + " | Puntuacion: " + puntuacion);
+        System.out.println();
+    }
+
     private void mostrarResultadoFinal() {
     }
 
     private int[] solicitarSegundaPosicion(Tablero tablero, int[] primera)
     {
         return null;
-    }
-
-    private void mostrarEstadisticas() {
     }
 
     private int[] solicitarPosicion(Tablero tablero) {
