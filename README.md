@@ -3,6 +3,8 @@ Juego de Memoria – Java 21:
 
 <img width="800" height="600" alt="NGcZxTbDce7kFRXLbFzk9YeJb2TCZJt8xMAdsrreDTQVu-aodnU35C9uGHcGOHfkH_QpUlw53QBO_eb7Qq98Q0m9WGTxxuuxlq90M6AipoFx7zUfW8bjCwbR-ab41b2SpQj2RNGSm0zfE8Ysc2p7d_t_OSOFPSFQHS_aaYdxAB-6kx6mueJgZjmaGJ8HwZsh" src="https://github.com/user-attachments/assets/73b285a5-7866-4035-85ab-026e87ad309d" />
 
+<img width="1279" height="1077" alt="image" src="https://github.com/user-attachments/assets/fa9f9e7d-d9a6-476a-ae86-b48505c727cb" />    
+
 ```
 
 Juego de consola desarrollado en Java 21. El objetivo es encontrar las 8 parejas de números ocultas en un tablero de 4 × 4.
