@@ -195,7 +195,24 @@ public class JuegoMemoria {
         }
     }
 
-    private boolean preguntarRevancha() {
-        return false;
+    private boolean preguntarRevancha()
+    {
+        while (true)
+        {
+            System.out.print("¿Deseas jugar nuevamente ? (S/N): ");
+            String respuesta = scanner.nextLine().trim();
+
+            if (respuesta.equalsIgnoreCase("S"))
+            {
+                return true;
+            }
+
+            if (respuesta.equalsIgnoreCase("N"))
+            {
+                return false;
+            }
+
+            System.out.println("RESPUESTA invalidad! escribe S o N!!");
+        }
     }
-}
+}   
