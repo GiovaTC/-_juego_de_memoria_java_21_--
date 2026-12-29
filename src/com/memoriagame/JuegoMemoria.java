@@ -181,7 +181,18 @@ public class JuegoMemoria {
 
     private int[] solicitarSegundaPosicion(Tablero tablero, int[] primera)
     {
-        return null;
+        while (true)
+        {
+            int[] segunda = solicitarPosicion(tablero);
+
+            if (segunda[0] == primera[0] && segunda[1] == primera[1])
+            {
+                System.out.println("DEBES seleccionar una casilla diferente!");
+                continue;
+            }
+
+            return segunda;
+        }
     }
 
     private boolean preguntarRevancha() {
